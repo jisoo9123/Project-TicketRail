@@ -22,7 +22,7 @@ Kubernetes 기반 열차 예매 서비스 인프라 구축 및 하이브리드 �
 
 프로젝트 아키텍처, 개인 담당 업무, 인프라 설계 및 구축 과정, 트러블슈팅, 성능 검증 결과는 Notion 포트폴리오에서 확인할 수 있습니다.
 
-- Notion 포트폴리오 (링크 추가 예정)
+- [Notion 포트폴리오 바로가기](https://app.notion.com/p/TicketRail-4213919811d98066b996c34f41b5c740?source=copy_link)
 
 ## 참고 사항
 
